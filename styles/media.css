@@ -1,0 +1,21 @@
+@media screen and (max-width: 600px) {
+  .offer-container {
+    grid-template-columns: 1fr;
+    padding: 40px;
+    text-align: center;
+  }
+  .portfolio-image {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .discount-badge {
+    display: none;
+  }
+  .footer {
+    padding: 48px 0;
+  }
+  .footer-info,
+  .footer-rights {
+    flex-direction: column;
+    align-items: center;
+  }
+}
